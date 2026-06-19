@@ -1,0 +1,6 @@
+{
+  "name": "رحلة شجرة الإيمان",
+  "description": "تطبيق تفاعلي مبسط للأطفال لتعلم سورة الملك، العقيدة، السيرة النبوية والقرآن الكريم من خلال رحلة بصرية شيقة في شجرة الإيمان وجمع النجوم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

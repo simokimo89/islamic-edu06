@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;900&display=swap');
+
+@theme {
+  --font-sans: "Cairo", "Tajawal", system-ui, -apple-system, sans-serif;
+  --font-display: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: radial-gradient(circle at 50% 50%, #144026 0%, #0b2414 70%);
+  background-attachment: fixed;
+  color: #ffffff;
+  overflow-x: hidden;
+  direction: rtl;
+}
+
+/* Base scrollbar styles for child-friendly look */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0b2414;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e7d32;
+  border-radius: 10px;
+  border: 2px solid #0b2414;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4caf50;
+}
+
+/* Playful pulse keyframes for stars */
+@keyframes starPulse {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.1) rotate(5deg); }
+}
+
+.pulsing-star {
+  animation: starPulse 2s infinite ease-in-out;
+}
+
+@keyframes floatAnim {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+.floating-element {
+  animation: floatAnim 4s infinite ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  55% { transform: translateX(6px); }
+  85% { transform: translateX(-3px); }
+}
+
+.animate-shake {
+  animation: shake 0.3s ease-in-out;
+}
